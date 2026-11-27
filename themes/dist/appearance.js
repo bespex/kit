@@ -1,4 +1,4 @@
-// <sx-appearance>: the choice of colour theme and style, the same in every app (PLAN.md K4). It goes into
+// <sx-appearance>: the choice of colour theme and style, the same in every app (ROADMAP.md K4). It goes into
 // the app's own settings dialog; the app decides where, stores the value and puts it on the page.
 //
 //   <sx-appearance lang="de" axes="shape structure chrome emphasis density"></sx-appearance>

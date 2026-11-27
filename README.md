@@ -37,7 +37,7 @@ themes: [themes/README.md](themes/README.md).
 Each part has its own tags (`themes-v…`, `desktop-v…`). Theme IDs, style values, role names and public
 functions stay stable; a change that breaks one needs a new major version. Apps raise versions on purpose.
 
-What comes next: [PLAN.md](PLAN.md).
+What comes next: [ROADMAP.md](ROADMAP.md); open questions and smaller tasks in [TODO.md](TODO.md), ideas in [IDEAS.md](IDEAS.md).
 
 ## License
 

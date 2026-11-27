@@ -1,5 +1,5 @@
 // The two things a user chooses in every app: a colour theme (only colours) and a style (only form and
-// weight, no colour of its own). See PLAN.md K1 and K2.
+// weight, no colour of its own). See ROADMAP.md K1 and K2.
 
 /** A colour theme file (themes/colors/*.json). Required are the colours with meaning; everything else
  *  is derived unless the theme sets it, so every theme delivers every role. */
