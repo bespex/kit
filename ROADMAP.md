@@ -43,7 +43,7 @@ Voraussetzung: keine (entschieden mit dem Nutzer am 2026-11-26; Entwürfe in `.s
   - **Tasten:** `Strg+1…n` (die sichtbaren Reiter von links) und `Strg+Tab` (`⇧` zurück) wechseln die Reiter, `Strg+F` Suche, `Strg+Z` rückgängig, Pfeile, `Pos1`, `Ende` wählen aus, `⏎` öffnet (an der betonten Karte: Hauptaktion), `Esc` schließt stufenweise (Menü, Details, Suche, Fenster). App-eigene Tasten bleiben.
 - [ ] `ui/` (`@bespex/ui`, Tags `ui-v…`) bauen und als `ui-v0.1.0` taggen: `sx-ui.css` mit den Bausteinen als Klassen über den Rollen `--sx-*`, ohne JavaScript, dazu eine Galerie-Seite. Tasqlet bindet es über den Git-Tag ein, Maillet kopiert es wie `dist/kit` (`tools/update-kit.sh` erweitern). Das Fensterverhalten folgt später im Crate (K6).
 - [ ] Tasqlet 2.8 auf `@bespex/ui` umstellen.
-- [ ] Maillet P1 und P2 umsetzen (Maillet `PLAN.md`).
+- [ ] Maillet P1 und P2 umsetzen (`../Maillet/ROADMAP.md`).
 
 Prüfung: Beide Apps nutzen `@bespex/ui`; beide nacheinander öffnen, jeden Ablauf einmal mit Tastatur und einmal mit Maus, in Popover und Seitenleiste, mit dem Tray links und rechts.
 
@@ -67,7 +67,7 @@ Status: offen
 Ziel: Dünne Helfer statt eines Rahmens; die App baut Menü und Verhalten weiter selbst. Nicht im Crate: Menüs, globale Tastenkürzel (Tauri-Plugin genügt).
 Voraussetzung: K9 (Fensterform)
 
-- [ ] **Tray:** ksni-Gerüst, Icons in den Größen des Protokolls (`rgba_to_argb`, Verkleinern), die Zustandsmarken nach `../PLAN.md` §8 an genau einer Stelle (Zahl-Pille, Zustandspunkt, Tasse), Prüfung auf einen Tray-Host, Rückfall ohne Host (GNOME ohne Erweiterung). Heute dreifach in Tasqlet `tray.rs`, CodeDeck `tray.rs`/`icon.rs`, Maillet `app/tray.rs`.
+- [ ] **Tray:** ksni-Gerüst, Icons in den Größen des Protokolls (`rgba_to_argb`, Verkleinern), die Zustandsmarken nach `../GESTALTUNG.md` §8 an genau einer Stelle (Zahl-Pille, Zustandspunkt, Tasse), Prüfung auf einen Tray-Host, Rückfall ohne Host (GNOME ohne Erweiterung). Heute dreifach in Tasqlet `tray.rs`, CodeDeck `tray.rs`/`icon.rs`, Maillet `app/tray.rs`.
 - [ ] **Plattform:** X11 oder Wayland, Desktop, Fenster nach vorn holen unter X11 (Tasqlet/CodeDeck `platform.rs`, CodeDeck `window.rs`).
 - [ ] **Einzelinstanz und Socket:** `$XDG_RUNTIME_DIR/bespex/<app>.sock`, Protokoll aus `docs/interop.md` (Tasqlet `instance.rs`, CodeDeck `hub.rs`).
 - [ ] **Konfiguration:** `~/.config/<app>/`, atomar schreiben, Migration alter Formate.
