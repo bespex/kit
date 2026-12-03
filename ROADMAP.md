@@ -57,7 +57,7 @@ Voraussetzung: `docs/interop.md` mit der ersten Übergabe (Tasqlet 3.4), `docs/m
   - URL-Schemata über `x-scheme-handler` in der `.desktop`-Datei: `maillet://message/<id>`, `tasqlet://item/<id>`. Ein Chip in Tasqlet öffnet die Mail in Maillet.
   - Erkennen, ob eine App installiert ist; „An Tasqlet“ erscheint nur dann.
   - Richtung: Eine Mail wird in Tasqlet zur Quelle einer Aufgabe, die Aufgabe lebt dann in Tasqlet. Rückweg und Kopplung später.
-- [ ] `docs/mcp.md`: Unterbefehl `<app> mcp` über stdio als Client des App-Sockets; jede KI-Änderung sichtbar und rückgängig zu machen (Tasqlet D23); getrennte Server je App.
+- [ ] `docs/mcp.md` nach dem Vorbild von Tasqlet 2.7: Unterbefehl `<app> mcp` über stdio als Client des App-Sockets, ohne laufende App direkt auf den Dateien; die KI sieht nur, was der Nutzer ausgewählt hat (Tasqlet: die Aufgabe im Fokus); Schreibwerkzeuge nur auf Wunsch, mit ID-Prüfung; jede KI-Änderung sichtbar und rückgängig zu machen (Tasqlet D50); getrennte Server je App.
 - [ ] `docs/glossary.md`: Begriff, de, en, Bedeutung, App. Erste Einträge: Farbthema, Stil, Tray, Einstellungen, Aufgabe und Idee (Tasqlet), **Vorgang** (Maillet: eine Mail, die noch Arbeit braucht; ersetzt dort „Task“, die Ordner `Tasks/…` werden umbenannt).
 
 Prüfung: Die drei Dokumente liegen in `docs/`, die betroffenen Apps verweisen darauf.
@@ -72,6 +72,7 @@ Voraussetzung: K9 (Fensterform)
 - [ ] **Einzelinstanz und Socket:** `$XDG_RUNTIME_DIR/bespex/<app>.sock`, Protokoll aus `docs/interop.md` (Tasqlet `instance.rs`, CodeDeck `hub.rs`).
 - [ ] **Konfiguration:** `~/.config/<app>/`, atomar schreiben, Migration alter Formate.
 - [ ] **Autostart** (Tasqlet, CodeDeck).
+- [ ] **MCP:** den App-neutralen Teil aus Tasqlet übernehmen (stdio-Server mit `rmcp`, Werkzeuge als Tabelle, Weg über den Socket, sonst direkt), sobald Maillet einen MCP-Server bekommt.
 - [ ] **Fensterform** nach K9: Popover am Symbol oder Seitenleiste, Seite des Trays erkennen und merken, Ausblenden bei Fokusverlust, Anheften, Höhe nach Inhalt in Grenzen, breite Details (heute Maillet `app/windows.rs`, Tasqlet `popover.rs`).
 
 Prüfung: Tasqlet, CodeDeck und Maillet nutzen das Crate; ihr Tray-Code schrumpft auf Zustand und Menü; Abnahme auf Cinnamon (X11), KDE (Wayland), GNOME mit und ohne AppIndicator-Erweiterung.
