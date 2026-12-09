@@ -99,9 +99,6 @@ eigenen Akzent (Orange, Hellblau, Sonnen-Gelbgrün, Mondcreme, Honig).
 1. Wald: Akzent Sonnenstrahl (Vorschlag) oder Ocker?
 2. Projektleiste: gefällt nicht in jedem Thema; vermutlich eine Frage der Abgrenzung (Stilachsen), nicht der Farbe.
 
-Entwürfe aller acht Themen als Theme-Dateien und Bilder: in CodeDeck unter `.scratch/themen-natur/` (nicht im
-Repository).
-
 ## 5. Umfang
 
 `themes/colors/*.json` (Namen, Farben; `frost`, `studio`, `terminal` löschen), `npm run build` und `npm run check`,
