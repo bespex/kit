@@ -16,7 +16,7 @@ Ziel: Alle Apps nutzen den Satz aus `themes/` statt eigener Themen.
 Voraussetzung: K1–K4
 
 - [~] U1 CodeDeck: gebaut 2026-11-25 (CodeDeck `docs/STYLING.md`, Stand-Zeile): Rollen `--sx-*`, eigene Stufen `--cd-*`, Achsen Form, Gliederung, Farbigkeit, Effekte; „Ereignisse“ bleibt CodeDecks Einstellung; alte Themes übersetzt. (in Arbeit: Abnahme am Desktop)
-- [ ] U2 Qiew `packages/frame`: vier feste Blöcke durch den Satz ersetzen, `--x-*` → `code-*`, `--bg`/`--fg`/`--surface`/`--border` → Rollen, Auswahl im Menü (`layout="compact"`); `soft-light` → `paper`, `soft-dark` → `graphite`, `nord` → `fjord`.
+- [x] U2 Qiew: gebaut und am Desktop abgenommen 2026-12-09, veröffentlicht mit den Releases vom selben Tag (Qiew `packages/frame`, `base.css` und `views.ts`): `sx.css` statt der vier Blöcke, App-CSS liest nur Rollen (`--x-*` → `code-*`), eigene Stufen `--q-*`; nur das Farbthema, Stil fest `calm`; Auswahl als Kacheln im Palettenmenü; `soft-light` → `paper`, `soft-dark` → `graphite`, `nord` → `fjord`; trisq ohne Wahl, Hyqe und Trisq färben die Toolbar nach der Seite. Shoqe wählt das Theme der Folien zusätzlich selbst (`theme:` im Vortrag).
 - [~] U3 Tasqlet: gebaut 2026-11-25 (Tasqlet D38). (in Arbeit: Abnahme am Desktop)
 - [~] U4 Maillet: gebaut 2026-11-25 (Maillet `DESIGN.md` 5.9): `dist/kit` als Kopie (`tools/update-kit.sh <tag>`), `dist/look.js` für alle vier Fenster, Auswahl unter General → Appearance, `appearance` in `config.json`, Achsen Form, Gliederung, Leisten; Mond-Knopf entfallen, alte Wahl hell/dunkel übernommen. (in Arbeit: Abnahme am Desktop)
 
