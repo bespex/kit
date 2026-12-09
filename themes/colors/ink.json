@@ -1,19 +1,43 @@
 {
   "id": "ink",
-  "name": { "de": "Tinte", "en": "Ink" },
+  "name": {
+    "de": "Klippe",
+    "en": "Cliff"
+  },
   "scheme": "light",
-  "bg": "#ffffff",
-  "fg": "#111418",
-  "accent": "#2b3a8f",
+  "bg": "#fbfdff",
+  "fg": "#111a24",
+  "accent": "#1f4f9a",
   "ok": "#2b7a3d",
   "warn": "#9a6700",
   "danger": "#c4231c",
   "info": "#0e6e8c",
   "ai": "#7a3f9a",
-  "tint": "#5b6472",
-  "areas": ["#6b7280", "#6b7280", "#2b3a8f", "#2b3a8f"],
+  "tint": "#5b7a99",
   "onAccent": "#ffffff",
-  "series": ["#2b3a8f", "#0f766e", "#8a3f8f", "#a33a5a", "#4a6b2a", "#5b6472"],
-  "code": { "tag": "#2b3a8f", "attr": "#9a6700", "string": "#2b7a3d", "comment": "#6b7280", "keyword": "#7a3f9a", "meta": "#c4231c", "entity": "#0e6e8c" },
-  "surfaces": { "panel": "#f4f5f7", "raised": "#ffffff", "field": "#fafbfc", "hover": "#eceef1", "line": "#e0e3e7", "mark": "#fff1a8" }
+  "series": [
+    "#3a6fd8",
+    "#8a4fd6",
+    "#0f8a8a",
+    "#c2417a",
+    "#4f7a1f",
+    "#5b6b80"
+  ],
+  "code": {
+    "tag": "#1f6fd1",
+    "attr": "#9a6200",
+    "string": "#1e7f4f",
+    "comment": "#647383",
+    "keyword": "#7a4fd6",
+    "meta": "#c2417a",
+    "entity": "#0e7490"
+  },
+  "surfaces": {
+    "panel": "#eef3f8",
+    "raised": "#ffffff",
+    "field": "#f7fafc",
+    "hover": "#e5edf5",
+    "line": "#d7e1eb",
+    "mark": "#fff1a8"
+  }
 }

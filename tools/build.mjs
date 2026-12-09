@@ -14,8 +14,8 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const themes = join(root, "themes");
 
-/** The order in the pickers, four in a row after "auto": the light themes, then the dark ones. */
-const THEME_ORDER = ["paper", "frost", "ink", "colorful", "graphite", "fjord", "forest", "moon", "elegance", "studio", "terminal"];
+/** The order in the pickers, three in a row after "auto": the light themes, then the dark ones. */
+const THEME_ORDER = ["paper", "ink", "colorful", "graphite", "fjord", "forest", "moon", "elegance"];
 const STYLE_ORDER = ["tool", "calm", "stage"];
 const AUTO = { light: "paper", dark: "graphite" };
 

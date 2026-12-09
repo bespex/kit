@@ -1,6 +1,7 @@
 import { type Appearance, type Style } from "./types.js";
 export declare const DEFAULT_APPEARANCE: Appearance;
-/** Themes that left the set, and the one a stored choice moves to (ROADMAP.md K8). */
+/** Themes that left the set, and the one a stored choice moves to (ROADMAP.md K8). Frost, Studio and Terminal
+ *  (2026-12-09) are not listed: few installs had them, an unknown id falls back to "auto". */
 export declare const RETIRED: Record<string, string>;
 /** Styles that left the set, and the one a stored choice moves to. */
 export declare const RETIRED_STYLES: Record<string, string>;

@@ -2,8 +2,9 @@
 
 Colour themes and styles for the be spex apps. The user chooses two things in every app, independently:
 
-- a **colour theme** (only colours): `auto`, `paper`, `frost`, `sage`, `colorful`, `graphite`, `fjord`,
-  `forest`, `moon`, `elegance`, `studio`, `terminal` (12, four in a row in the picker);
+- a **colour theme** (only colours), each named after a picture from nature: `auto`, then light `paper`
+  (Dune), `ink` (Cliff), `colorful` (Blossom), and dark `graphite` (Volcano), `fjord`, `forest`, `moon`,
+  `elegance` (Amber); nine, three in a row in the picker. Each has a role of its own (`docs/themen-natur.md`);
 - a **style** (only form and weight, no colour of its own): one of three presets, `tool`, `calm`
   (default), `stage`, or seven steps of the user's own.
 

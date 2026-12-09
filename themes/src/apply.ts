@@ -8,8 +8,9 @@ import { AXES, type Appearance, type Axis, type Style } from "./types.js";
 
 export const DEFAULT_APPEARANCE: Appearance = { theme: "auto", style: "calm" };
 
-/** Themes that left the set, and the one a stored choice moves to (ROADMAP.md K8). */
-export const RETIRED: Record<string, string> = { sepia: "paper", contrast: "graphite", sage: "ink", neon: "studio" };
+/** Themes that left the set, and the one a stored choice moves to (ROADMAP.md K8). Frost, Studio and Terminal
+ *  (2026-12-09) are not listed: few installs had them, an unknown id falls back to "auto". */
+export const RETIRED: Record<string, string> = { sepia: "paper", contrast: "graphite", sage: "ink", neon: "graphite" };
 
 /** Styles that left the set, and the one a stored choice moves to. */
 export const RETIRED_STYLES: Record<string, string> = { plastic: "calm" };

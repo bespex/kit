@@ -82,18 +82,15 @@ Status: in Arbeit
 Ziel: Ein eigener, angemessener Satz statt des aus dem Bestand übernommenen (CodeDeck, Tasqlet, Qiew). Themen dürfen wegfallen, zusammengelegt oder neu entworfen werden, Werte dürfen sich ändern.
 Voraussetzung: K5 (Apps umgestellt)
 
-- [~] **Genau 12 Farbthemen** (in der Auswahl 4 breit, 3 hoch; heute 12 plus „Automatisch“), klar verschieden, je eins hell und dunkel als Grundlage, dazu Charaktere mit eigener Rolle im Satz. Ob „Automatisch“ eine Kachel bleibt oder anders gewählt wird, gehört dazu. (in Arbeit: Stand 2026-11-26 unten)
-  - Behalten: Papier, Graphit, Fjord, Wald, Mond, Eleganz.
-  - Entfernt: Sepia (→ Papier), Kontrast (→ Graphit), Salbei (→ Tinte; zu viel Pastellgrün), Neon (→ Studio).
-  - Neu: Frost (kühles Hell, Gegenstück zu Fjord), Tinte (neutrales Weiß, Tintenblau; vorher war kein helles Thema neutral), **Studio** (edles dunkles Thema, dessen Mitte sich klar von den Leisten absetzt: fast schwarze Leisten und Spalten, schiefergraues Deck, Champagnergold).
-  - Überarbeitet: Bunt (neutrale Fläche, Mint/Himmelblau/Koralle/Sonnengelb statt Lila, `areaBoost` = 2), Terminal (Phosphorgrün, ANSI-Farben).
-  - Reihenfolge: Automatisch, Papier, Frost, Tinte, Bunt, dann die sieben dunklen. Das Feld `shadow` bleibt für künftige Themen.
+- [x] **Acht Farbthemen aus der Natur** (Nutzer, 2026-12-09; vorher geplant: 12), mit „Automatisch“ 3 × 3 in der Auswahl. Jedes mit eigener Rolle; Namen und Farben in `docs/themen-natur.md`.
+  - Hell: Düne (`paper`), Klippe (`ink`), Kirschblüte (`colorful`). Dunkel: Vulkan (`graphite`), Fjord, Wald (`forest`), Mond (`moon`), Bernstein (`elegance`).
+  - Entfernt ohne Abbilden (wenige Installationen, Rückfall auf „Automatisch“): Frost, Studio, Terminal. Früher entfernt: Sepia (→ Papier), Kontrast (→ Graphit), Salbei (→ Tinte), Neon (→ Graphit).
 - [~] **Drei Stile** plus „Eigener“, damit sie in eine Zeile passen (Entscheidung des Nutzers 2026-11-25). (in Arbeit: Abnahme der neuen Bühne)
   - Werkzeug und Ruhig bleiben, Plastisch entfällt (→ Ruhig).
   - Bühne neu: rund, Linien, Leisten kontrastiert, Hervorhebung Bühne, normal, farbig, Effekte dezent; vorher verwischten Flächen, reiche Effekte und auslaufende Bereiche die Grenzen der Ansichten in CodeDeck.
   - Regler für „Eigener“: zwei Achsen je Zeile.
 - [x] Wegfallende IDs bildet `normalize` auf das nächstliegende Thema ab, damit gespeicherte Wahlen der Apps weiter gelten (`RETIRED` in `apply.ts`).
-- [ ] Jedes Thema besteht die Prüfung mit jedem Stil.
+- [x] Jedes Thema besteht die Prüfung mit jedem Stil.
 - [ ] Abnahme gemeinsam mit dem Nutzer an der Galerie, in jedem Stil.
 
-Prüfung: 12 Themen und drei Stile plus „Eigener“ bestehen die Prüfung; Abnahme an der Galerie in jedem Stil.
+Prüfung: 8 Themen und drei Stile plus „Eigener“ bestehen die Prüfung; Abnahme an der Galerie in jedem Stil.

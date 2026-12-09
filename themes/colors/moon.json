@@ -5,22 +5,25 @@
     "en": "Moon"
   },
   "scheme": "dark",
-  "bg": "#121417",
-  "fg": "#e8ebf0",
-  "accent": "#e9c46a",
+  "bg": "#0d1016",
+  "fg": "#e3e7ef",
+  "accent": "#efe3b8",
   "ok": "#8fd3a0",
   "warn": "#ff9f6e",
   "danger": "#ff6b81",
   "info": "#a9c1d6",
-  "ai": "#bcabf1",
+  "ai": "#b9a8f0",
   "done": "#82d8c1",
-  "tint": "#5a6a8a",
+  "tint": "#4a5a80",
+  "onAccent": "#0d1016",
   "surfaces": {
-    "panel": "#191c21",
-    "raised": "#272a30",
-    "line": "#2f333a",
-    "overlay": "#1b273e",
-    "overlayHover": "#283751",
-    "overlayLine": "#41506c"
+    "panel": "#131722",
+    "raised": "#1c2130",
+    "field": "#0a0c11",
+    "hover": "#1d2332",
+    "line": "#252b3a",
+    "overlay": "#1a2236",
+    "overlayHover": "#253049",
+    "overlayLine": "#3b4866"
   }
 }

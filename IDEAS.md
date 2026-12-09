@@ -3,7 +3,7 @@
 <!-- Entwürfe. Nicht ohne ausdrückliche Freigabe umsetzen. -->
 
 ## Achse Schrift
-Achse **Schrift** (System · Rund · Mono) als achte Stilachse; `terminal` wirkt ohne Mono nur halb. CodeDeck hat mit dem Umstieg Mono für Terminal verloren.
+Achse **Schrift** (System · Rund · Mono) als achte Stilachse; damit könnte ein Thema wie das 2026-12-09 entfernte Terminal zurückkommen, das ohne Mono nur halb wirkte.
 
 ## Akzent der App
 Eine Einstellung ersetzt den Akzent des Themas durch die Markenfarbe der App (CodeDeck-Orange, Maillet-Petrol, Tasqlet-Rostrot). Die Prüfung müsste diese Paare mittesten.
