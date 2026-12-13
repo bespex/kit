@@ -3,8 +3,9 @@
 Entwurf, Stand 2026-12-12, dritte Fassung nach deinen Rückmeldungen. Gilt für Tasqlet und Maillet, am Handy und
 am Desktop. Die Bilder dazu stehen in `index.html` (gleicher Ordner). Stand der Umsetzung am 2026-12-13: gebaut in
 Tasqlet (Desktop D53, D54; Android A42, A43) und Maillet für Android (A31), am Desktop von Maillet in Arbeit (dort
-ROADMAP P4 bis P9). Offene Vorschläge aus dem Review vom 2026-12-13 stehen in `../../../Tasqlet/docs/Review.md` und
-`../../../Maillet/docs/Review.md`.
+ROADMAP P4 bis P9). Die Entscheidungen aus dem Review vom 2026-12-13 sind hier eingearbeitet, aber **noch nicht
+gebaut**: 0.1, Abschnitt 9 und die Stellen, die darauf verweisen. Einzelheiten je App stehen in
+`../../../Tasqlet/docs/Review.md` (R…) und `../../../Maillet/docs/Review.md` (M…).
 
 ## 0. Entschieden (deine Antworten)
 
@@ -22,7 +23,21 @@ ROADMAP P4 bis P9). Offene Vorschläge aus dem Review vom 2026-12-13 stehen in `
 | Ziele in „Neu“ | Fokus · Danach · Idee |
 | Suche | der App-Name oben links ist als Logo mit Lupe das Suchfeld (Abschnitt 3.1) |
 | Englische Namen | die Platzhalter bleiben |
-| Postfächer-Ansicht | gut so (Kacheln); Übersetzung der Ordnernamen nach bekannten Mustern (Abschnitt 5.1) |
+| Postfächer-Ansicht | gut so (Kacheln); Übersetzung der Ordnernamen nach bekannten Mustern (Abschnitt 4.1) |
+
+### 0.1 Entschieden im Review vom 2026-12-13 (noch nicht gebaut)
+
+| Thema | Entscheidung | Review |
+|---|---|---|
+| Was „Im Blick“ in Maillet zeigt | alle Mails im Eingang ohne Stern, gelesen oder nicht, gleich wie alt; ohne Nebenbei und ausgeblendeten Altbestand | M1, M2 |
+| „Rauschen“ | heißt **Nebenbei** | M3 |
+| Zähler | Maillet: Ziel ist 0. Tasqlet: Auskunft, kein Ziel | M1, M10, R11 |
+| Zurückgestellte Aufgaben | eigener Abschnitt „Zurückgestellt“ oben unter Ideen | R1 |
+| Warten | in beiden Apps sichtbar, mit Alter, ohne Frist | M4, R2 |
+| Angefangene Aufgaben | nur die Marke (halb gefüllter Ring); ein Hinweis frühestens nach einer Woche Alltag | R4 |
+| Belohnung | belohnt wird das Abschließen: in Tasqlet jede Aufgabe, in Maillet vor allem der leere Eingang | M6, R7, R9 |
+| „Heute erledigt“ / „Heute entschieden“ | leise Zahl als Bestätigung, keine Auswertung | M7, R8 |
+| Brücke von Maillet nach Tasqlet | vorerst nur eine Faustregel (9.4); die Übergabe später und nur am Desktop | M9, R3 |
 
 ## 1. Das gemeinsame Modell
 
@@ -48,9 +63,9 @@ Oberbegriff für alles, was etwas von dir will; in Maillet sagt die Oberfläche 
 | | **Im Blick** | **Zweiter Ort** | **Erledigt** |
 |---|---|---|---|
 | Frage | Was steht an? | Was habe ich mir aufgehoben? | |
-| Tasqlet | Aufgaben in deiner Reihenfolge, #1 ist **Im Fokus** | **Ideen**: noch nicht fertig gedachte Aufgaben | Archiv |
-| Maillet | neue Mails, älteste zuerst, ohne Rauschen; die älteste ist **Im Fokus** | **Gemerkt**: Mails mit Stern, darunter „Wartet auf Antwort“ | Archiv oder gewählter Ordner |
-| Zähler | ja, Ziel ist 0 | Gemerkt: leise Zahl; Ideen: keine | nein |
+| Tasqlet | Aufgaben in deiner Reihenfolge, #1 ist **Im Fokus** | **Ideen**: oben „Zurückgestellt“ (Aufgaben, die gerade nicht dran sind), darunter noch nicht fertig Gedachtes | Archiv |
+| Maillet | alle Mails im Eingang ohne Stern, älteste zuerst, ohne Nebenbei; die älteste ist **Im Fokus** | **Gemerkt**: Mails mit Stern, darunter „Wartet auf Antwort“ | Archiv oder gewählter Ordner |
+| Zähler | Maillet: ja, Ziel ist 0. Tasqlet: ja, als Auskunft; kein Ziel | Gemerkt und Zurückgestellt: leise Zahl; Ideen: keine | nein |
 | Arbeitsart | entscheiden, tun | Gemerkt: **arbeiten** (öffnen, antworten, erledigen); Ideen: **denken**, Ausgereiftes geht in den Fokus | |
 
 **Lebenslauf:**
@@ -63,7 +78,7 @@ Oberbegriff für alles, was etwas von dir will; in Maillet sagt die Oberfläche 
 
 **Was bewusst unterschiedlich bleibt:** Die Reihenfolge (du bestimmst / die Ankunft bestimmt, doch auch in
 Maillet lässt sich eine andere Mail in den Fokus nehmen); die Pause nur in Tasqlet; Antworten,
-Ablegen, Rauschen und „Wartet auf Antwort“ nur in Maillet.
+Ablegen, Nebenbei und „Wartet auf Antwort“ nur in Maillet (in Tasqlet gibt es dafür die Marke „wartet“, 9.1).
 
 ## 2. Wörter
 
@@ -80,9 +95,12 @@ Ablegen, Rauschen und „Wartet auf Antwort“ nur in Maillet.
 | **Erledigt** | der Ausgang | Erledigt | Done |
 | **Pause** | nur Tasqlet | | |
 | **Wartet auf Antwort** | nur Maillet: Gesendetes mit Stern | | Waiting for reply |
-| **Rauschen** | nur Maillet: Maschinenpost, nicht aktuell, zählt nirgends | | Noise |
+| **wartet** | nur Tasqlet: Marke an einer Aufgabe, die an jemand anderem hängt | wartet | waiting |
+| **Zurückgestellt** | nur Tasqlet: Abschnitt unter Ideen, Aufgaben aus dem Fokus | Zurückgestellt | Set aside |
+| **Nebenbei** | nur Maillet: Post, die man bei Gelegenheit liest (Newsletter, Versandmeldungen); zählt nirgends. Gegenwort ist der Ort „Im Blick“ | Nebenbei | Aside |
+| **Altbestand** | nur Maillet: Mails vor einem festen Stichtag, auf Wunsch ausgeblendet; zählt nirgends | Altbestand | Backlog |
 
-**Entfallen:** „Jetzt“ (als Verb), „Zwischendurch“, „Anpinnen“, „In Arbeit“ bei Mails, „Aufgabe“ als Etikett an
+**Entfallen:** „Rauschen“ (wertet), „Jetzt“ (als Verb), „Zwischendurch“, „Anpinnen“, „In Arbeit“ bei Mails, „Aufgabe“ als Etikett an
 Mails, „Bearbeiten“ als Name eines Orts, „Abgleich“ (die Oberfläche sagt „Synchronisieren“), Inbox, Junk, Trash.
 
 ### Der Name der Startseite: Im Blick
@@ -143,7 +161,8 @@ Meine Einschätzung: **besser als eine Lupe am Titel, mit zwei Bedingungen.**
 1. **Kopf:** Marke links mit Strich, rechts leichter Titel „Im Blick“, darunter die Zahlen. Der Name links ist das Suchfeld (3.1).
 2. **Im Fokus:** große Karte, immer die oberste.
 3. **Danach:** Zeilen derselben Bauart, kleiner.
-4. **Fuß, nur in Maillet:** „Rauschen (n)“, eingeklappt.
+4. **Fuß:** in Maillet „Nebenbei (n)“ und, falls ausgeblendet, „Altbestand (n)“, beide eingeklappt; in Tasqlet
+   „Heute erledigt: n“ (9.3).
 
 | Teil | Tasqlet | Maillet |
 |---|---|---|
@@ -195,7 +214,7 @@ Grundsatz: **Rechts bringt voran, links stellt weg.** Erledigt wird nur, was obe
   mit Stern, leiser dargestellt).
 - **Altbestand:** Mails im Ordner `Tasks` bleiben unter Gemerkt sichtbar, bis sie erledigt sind. Das Kanban am
   Desktop und das Anpinnen entfallen.
-- Keine Fristen und keine Erinnerungen (A8).
+- Keine Fristen und keine Erinnerungen (A8). Das Alter wird gezeigt, mehr nicht (9.1).
 
 ### 3.5 Tastatur: Text vor Beiwerk
 
@@ -297,10 +316,10 @@ keine Zahl.
 | Karten | gleiche Rundung, weicher Schatten; die Fokus-Karte mit Akzentkante und warmem Schein (A33) |
 | Symbole der Leiste | feine Linie, runde Enden. **Ruhig:** ganz neutral grau. **Offen** (die Seite wird gezeigt): Linie dunkel, und genau ein Teil in der Akzentfarbe, nämlich der, der im Symbol „lebt“: Im Blick der Fokuspunkt, Ideen der Glühfaden, Gemerkt der Stern, Postfächer die Mulde, Einstellungen ein Reglerknopf; dazu das Wort in Akzent und der kurze Strich (A38) |
 | Zeilen | 56 bis 76 dp, runde Plakette links |
-| Zähler | nur beim Fluss (Im Blick, Eingang, Entwürfe), nie beim Bestand |
-| Rückmeldung | kurzer Impuls beim Festlegen, Meldung mit „Rückgängig“ für sechs Sekunden, keine Bestätigungsfragen (Ausnahme: Löschen) |
-| Bewegung | die Karte gleitet dorthin, wohin sie geht: nach rechts = voran, nach links = weg |
-| Leerzustände | ein ruhiger Satz |
+| Zähler | deutlich nur beim Fluss (Im Blick, Eingang, Entwürfe); beim Bestand höchstens eine leise Zahl (Gemerkt, Zurückgestellt). Nur in Maillet ist 0 das Ziel |
+| Rückmeldung | kurzer Impuls beim Festlegen, Meldung mit „Rückgängig“ für sechs Sekunden (zehn, wenn sie eine zweite Aktion anbietet), keine Bestätigungsfragen (Ausnahme: Löschen); Wortlaut siehe 9.2 |
+| Bewegung | die Karte gleitet dorthin, wohin sie geht: nach rechts = voran, nach links = weg; der Moment des Abschließens siehe 9.3 |
+| Leerzustände | ein ruhiger Satz, dazu leise die Zahl des Tages (9.3) |
 | Zeit | keine Fristen, keine Erinnerungen, keine Zeitmessung (D1, D2, A8) |
 
 ## 6. Der Desktop zieht nach
@@ -314,7 +333,7 @@ keine Zahl.
 | Aktionen | dieselben Symbole; `E` Erledigt bleibt; `T` (Aufgabe) wird zu **Keep, Taste `K`**; `P` (Anpinnen) entfällt |
 | Bedienkonzept Maillet | „Bestand“ verliert sein Beispiel (Angepinntes); Abschnitt 3.3 ist neu zu fassen |
 | Postfächer | derselbe Kachelaufbau im Fenster, Reiter je Konto bleiben |
-| Tray | Zahl = Mails in „Im Blick“ (ohne Rauschen); Gemerkt zählt nicht ins Symbol |
+| Tray | Maillet: Zahl = Mails in „Im Blick“, gelesen oder nicht (ohne Nebenbei, ohne Altbestand); Gemerkt zählt nicht. Tasqlet: Zahl = Aufgaben in „Im Blick“ ohne wartende, als Auskunft |
 
 ## 7. Was noch offen ist
 
@@ -341,3 +360,37 @@ Reihenfolge-Vorschlag: 1) Tastatur-Fehler in Tasqlet Android (klein, keine Namen
 `Data` und in beiden Maillet-Apps (rein technisch, sofort sichtbar), 3) „Im Blick“, „In den Fokus nehmen“ und
 Zwischendurch-Entfall in Tasqlet, 4) Gemerkt mit Stern und Postfächer in Maillet, 5) Desktop. Aufgaben lege ich
 erst an, wenn du das Konzept freigibst.
+
+## 9. Regeln aus dem Review vom 2026-12-13 (noch nicht gebaut)
+
+### 9.1 Warten und Alter
+
+- Wartendes tritt zurück: leisere Schrift, davor ein bernsteinfarbener Punkt und das Wort „wartet“, dahinter das
+  Alter („seit 9 Tagen“).
+- **Der Punkt nennt den Zustand, nicht das Alter.** Er sieht nach einem Tag aus wie nach acht Wochen. Nach Alter
+  wird nichts eingefärbt, hervorgehoben oder gemeldet: Ein Alter ist keine Frist.
+- Stufen: „seit heute“, „seit gestern“, „seit n Tagen“, ab acht Wochen „seit n Wochen“.
+- Auch Aufgehobenes (Gemerkt, Zurückgestellt) zeigt sein Alter, ohne Punkt. Das Älteste steht oben.
+- Wartendes zählt nie in der Zahl am Tray.
+
+### 9.2 Wortlaut der Meldungen
+
+- Eine Meldung nennt die Sache und bestätigt die Handlung: „Erledigt: ‹Titel›“.
+- Den Ort nennt sie nur, wenn man ihn gerade selbst gewählt hat („In „Receipts“ abgelegt“).
+- Kein Wort aus der Technik. Titel und Betreffs werden auf etwa 40 Zeichen gekürzt.
+
+### 9.3 Belohnung
+
+- **Belohnt wird das Abschließen**, sonst nichts: nicht das Erfassen, Verschieben oder Merken.
+- **Die Gewichtung ist verschieden.** In Tasqlet ist jede Aufgabe ein Moment: Haken, Gleiten, kurze Ruhe, dann erst
+  die nächste Karte. In Maillet folgt die nächste Mail sofort; der große Moment ist der leere Eingang.
+- Am Handy gehört der Impuls „bestätigt“ (`CONFIRM`) allein diesem Moment: in Tasqlet der erledigten Aufgabe, in
+  Maillet dem leeren Eingang.
+- **Die Zahl des Tages** („Heute erledigt: 4“, „heute 14 entschieden“) ist Bestätigung, keine Auswertung: kein Ziel,
+  kein Vergleich, keine Serie, kein Verlauf, nichts davon im Tray. Bei null steht sie nicht da.
+- Kein Ton, kein Konfetti, keine Punkte. Bei reduzierter Bewegung Überblenden. Nichts davon blockiert die Bedienung.
+
+### 9.4 Mail oder Aufgabe
+
+Faustregel für alle, die beide Apps nutzen: Was sich durch Antworten erledigt, bleibt in Maillet unter Gemerkt. Was
+Arbeit braucht, wird eine Aufgabe in Tasqlet, und die Mail ist erledigt. Nichts wird in beiden Apps geführt.
