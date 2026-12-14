@@ -120,10 +120,16 @@ Strich sind **ein einziges Logo für beide Apps** (`logo/tasqlet.svg`, `logo/mai
 nach deinem Entwurf:
 
 - leichte, mäßig gesperrte Großbuchstaben;
-- eine **Lupe größer als die Schrift**, mit deutlichem Stiel, in der Farbe der App. Ein Kreis in Buchstabengröße
-  las sich als „Q“;
-- ein **langer Strich** in Farbe der App, der **mit dem L von „LET“ beginnt** (in beiden Namen) und bis kurz vor die Lupe reicht, mit Abstand zu
-  Buchstaben und Lupe, von derselben Stärke wie die Lupe.
+- eine **Lupe größer als die Schrift vor dem Namen**, mit deutlichem Stiel, in der Farbe der App: das Glas oben auf
+  Höhe der Großbuchstaben, der Stiel reicht bis auf die Höhe des Strichs. Ein Kreis in Buchstabengröße las sich als „Q“;
+- ein **Strich** in Farbe der App, der die ersten vier Buchstaben **ganz unterstreicht** („MAIL“, „TASQ“) und vor „LET“
+  endet, von derselben Stärke wie die Lupe;
+- das Zeichen vor dem Namen zeigt, was ein Tipp tut: die Lupe öffnet die Suche; auf Unterseiten steht dort ein Winkel
+  „‹“ in derselben Höhe (von der Versalhöhe bis zum Strich), der zurückführt (Maillet am Handy, dort A41). Der Name
+  steht in beiden Fällen an derselben Stelle, und der Titel einer Ansicht steht auf derselben Grundlinie wie der Name
+  im Logo, damit beim Wechsel der Ansichten nichts springt.
+
+Bis 2026-12-14 stand die Lupe rechts vom Namen und der Strich unter „LET“.
 
 Das Logo ist das Tippfeld der Suche (mindestens 48 dp hoch) und steht auf jeder Ansicht oben links. Es gilt am Handy
 und kann später auch Kopf, Symbol und Webseite prägen; am Desktop trägt Tasqlet es seit 2026-12-13
