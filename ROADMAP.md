@@ -43,7 +43,7 @@ Voraussetzung: keine (entschieden mit dem Nutzer am 2026-11-26; Entwürfe in `.s
   - **Tasten:** `Strg+1…n` (die sichtbaren Reiter von links) und `Strg+Tab` (`⇧` zurück) wechseln die Reiter, `Strg+F` Suche, `Strg+Z` rückgängig, Pfeile, `Pos1`, `Ende` wählen aus, `⏎` öffnet (an der betonten Karte: Hauptaktion), `Esc` schließt stufenweise (Menü, Details, Suche, Fenster). App-eigene Tasten bleiben.
 - [ ] `ui/` (`@bespex/ui`, Tags `ui-v…`) bauen und als `ui-v0.1.0` taggen: `sx-ui.css` mit den Bausteinen als Klassen über den Rollen `--sx-*`, ohne JavaScript, dazu eine Galerie-Seite. Tasqlet bindet es über den Git-Tag ein, Maillet kopiert es wie `dist/kit` (`tools/update-kit.sh` erweitern). Das Fensterverhalten folgt später im Crate (K6).
 - [ ] Tasqlet 2.8 auf `@bespex/ui` umstellen.
-- [ ] Maillet P1 und P2 umsetzen (`../Maillet/ROADMAP.md`).
+- [ ] Maillet P1 und P2 umsetzen (`../Spexlets/Maillet/Maillet-Desktop/ROADMAP.md`).
 
 Prüfung: Beide Apps nutzen `@bespex/ui`; beide nacheinander öffnen, jeden Ablauf einmal mit Tastatur und einmal mit Maus, in Popover und Seitenleiste, mit dem Tray links und rechts.
 

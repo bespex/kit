@@ -5,7 +5,7 @@ am Desktop. Die Bilder dazu stehen in `index.html` (gleicher Ordner). Stand der 
 Tasqlet (Desktop D53, D54; Android A42, A43) und Maillet für Android (A31), am Desktop von Maillet in Arbeit (dort
 ROADMAP P4 bis P9). Die Entscheidungen aus dem Review vom 2026-12-13 sind hier eingearbeitet, aber **noch nicht
 gebaut**: 0.1, Abschnitt 9 und die Stellen, die darauf verweisen. Einzelheiten je App stehen in
-`../../../Tasqlet/docs/Review.md` (R…) und `../../../Maillet/docs/Review.md` (M…).
+`../../../Spexlets/Tasqlet/Tasqlet-Desktop/docs/Review.md` (R…) und `../../../Spexlets/Maillet/Maillet-Desktop/docs/Review.md` (M…).
 
 ## 0. Entschieden (deine Antworten)
 
