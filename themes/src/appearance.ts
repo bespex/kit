@@ -2,7 +2,7 @@
 // the app's own settings dialog; the app decides where, stores the value and puts it on the page.
 //
 //   <sx-appearance lang="de" axes="shape structure chrome emphasis density"></sx-appearance>
-//   el.value = { theme: "fjord", style: "calm" };
+//   el.value = { theme: "dusk", style: "calm" };
 //   el.addEventListener("change", (e) => save(e.detail));   // detail: { theme, style }
 //
 // Attributes: `lang` (de | en, else the page's), `axes` (the style axes the app uses; the others are not

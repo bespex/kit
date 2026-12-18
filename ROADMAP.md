@@ -85,6 +85,7 @@ Voraussetzung: K5 (Apps umgestellt)
 - [x] **Acht Farbthemen aus der Natur** (Nutzer, 2026-12-09; vorher geplant: 12), mit „Automatisch“ 3 × 3 in der Auswahl. Jedes mit eigener Rolle; Namen und Farben in `docs/themen-natur.md`.
   - Hell: Düne (`paper`), Klippe (`ink`), Kirschblüte (`colorful`). Dunkel: Vulkan (`graphite`), Fjord, Wald (`forest`), Mond (`moon`), Bernstein (`elegance`).
   - Entfernt ohne Abbilden (wenige Installationen, Rückfall auf „Automatisch“): Frost, Studio, Terminal. Früher entfernt: Sepia (→ Papier), Kontrast (→ Graphit), Salbei (→ Tinte), Neon (→ Graphit).
+- [x] **Zweite Runde** (Nutzer, 2026-12-18, entworfen in Daylet; `docs/themen-natur.md` §6): Hell Sonne (`sonne`, neu), Kirschblüte, Klippe (überarbeitet). Dunkel Venus (`venus`, neu), Mond (Schrift weicher), Wald (gedämpft, Akzent Amber), Schiefer (`graphite`, statt Vulkan), Dämmerung (`dusk`, statt Fjord). „Automatisch“ = Sonne/Venus. Düne, Bernstein und Fjord entfallen ohne Abbilden (Rückfall auf „Automatisch“), ebenso Sepia.
 - [~] **Drei Stile** plus „Eigener“, damit sie in eine Zeile passen (Entscheidung des Nutzers 2026-11-25). (in Arbeit: Abnahme der neuen Bühne)
   - Werkzeug und Ruhig bleiben, Plastisch entfällt (→ Ruhig).
   - Bühne neu: rund, Linien, Leisten kontrastiert, Hervorhebung Bühne, normal, farbig, Effekte dezent; vorher verwischten Flächen, reiche Effekte und auslaufende Bereiche die Grenzen der Ansichten in CodeDeck.

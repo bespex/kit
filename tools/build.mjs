@@ -15,9 +15,9 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const themes = join(root, "themes");
 
 /** The order in the pickers, three in a row after "auto": the light themes, then the dark ones. */
-const THEME_ORDER = ["paper", "ink", "colorful", "graphite", "fjord", "forest", "moon", "elegance"];
+const THEME_ORDER = ["sonne", "colorful", "ink", "venus", "moon", "forest", "graphite", "dusk"];
 const STYLE_ORDER = ["tool", "calm", "stage"];
-const AUTO = { light: "paper", dark: "graphite" };
+const AUTO = { light: "sonne", dark: "venus" };
 
 const load = (dir, order) => {
   const all = readdirSync(join(themes, dir)).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync(join(themes, dir, f), "utf8")));

@@ -104,3 +104,25 @@ eigenen Akzent (Orange, Hellblau, Sonnen-Gelbgrün, Mondcreme, Honig).
 `themes/colors/*.json` (Namen, Farben; `frost`, `studio`, `terminal` löschen), `npm run build` und `npm run check`,
 Galerie prüfen. Neue Hauptversion des Kits. In den Apps: Auswahl als Raster 3 × 3, Verweise auf die entfallenen Ids
 entfernen (CodeDeck `LEGACY` in `src/theme.ts`).
+
+## 6. Zweite Runde (2026-12-18)
+
+Entworfen in Daylet (eigene Themen Sonne und Venus), dann für alle Apps übernommen (Nutzer, 2026-12-18). Ziel:
+deutlich verschiedene Themen mit guter Ergonomie. Leitlinien aus Studien und Gestaltungsregeln (Apple HIG,
+Material, NN/g, APCA): hell liest sich am Tag meist besser, darum drei solide helle Themen; dunkel ist stärker
+Geschmackssache, darum fünf. Dunkle Gründe nicht schwarz, Schrift nicht reinweiß und nicht zu hart (APCA bis etwa
+Lc −86 statt −92 bis −100), Akzente auf dunklem Grund entsättigt, höhere Ebenen heller.
+
+| Id | de / en | Rolle |
+|---|---|---|
+| `sonne` | Sonne / Sun | neu, ersetzt Düne: warmes Creme, Sonnenorange, Knöpfe Karamell; „Automatisch“ hell |
+| `colorful` | Kirschblüte / Blossom | unverändert |
+| `ink` | Klippe / Cliff | überarbeitet: Nebelgrau statt Kreideweiß, Petrol statt Kobalt, Schrift 13:1 statt 17:1 |
+| `venus` | Venus / Venus | neu, ersetzt Bernstein: warmes Neutraldunkel, Gold; „Automatisch“ dunkel |
+| `moon` | Mond / Moon | Schrift etwas weicher |
+| `forest` | Wald / Forest | Flächen halb so grün, Schrift neutral, Akzent Birkenrinde-Amber statt Limette |
+| `graphite` | Schiefer / Slate | ersetzt Vulkan (Id bleibt): neutrales Grau ohne Blaustich, Türkis |
+| `dusk` | Dämmerung / Dusk | neu, ersetzt Fjord (zu blau): gedämpftes Aubergine, Immergrün-Blau |
+
+Entfallen ohne Abbilden: `paper`, `elegance`, `fjord`; eine gespeicherte Wahl fällt auf „Automatisch“ zurück.
+Verworfen: Salbei (helles Grüngrau mit Moosgrün; schön, aber neben Klippe und Wald entbehrlich).

@@ -1,30 +1,22 @@
 {
   "id": "graphite",
   "name": {
-    "de": "Vulkan",
-    "en": "Volcano"
+    "de": "Schiefer",
+    "en": "Slate"
   },
   "scheme": "dark",
-  "bg": "#1b1e22",
-  "fg": "#f5f6f7",
-  "accent": "#f26500",
-  "ok": "#9cc39a",
-  "warn": "#e0a868",
-  "danger": "#e66a78",
-  "info": "#8fb1cf",
-  "ai": "#818cf8",
-  "accentFill": "#bd4f00",
-  "accentFillHover": "#a94600",
-  "onAccent": "#ffffff",
-  "accentInk": "#ff8a3c",
-  "series": [
-    "#7f95ff",
-    "#c08cf5",
-    "#4fc9bd",
-    "#e391d0",
-    "#62b6ee",
-    "#c3cf6c"
-  ],
+  "bg": "#1f2123",
+  "fg": "#dfe1e2",
+  "accent": "#5cc8bc",
+  "ok": "#9ccf80",
+  "warn": "#e8a25a",
+  "danger": "#ee6f7c",
+  "info": "#8fb4e0",
+  "ai": "#b0a2f2",
+  "done": "#d2d77a",
+  "tint": "#5b7f7b",
+  "onAccent": "#0e1f1d",
+  "accentSoft": "#1f3532",
   "code": {
     "tag": "#569cd6",
     "attr": "#9cdcfe",
@@ -34,25 +26,12 @@
     "meta": "#c586c0",
     "entity": "#d7ba7d"
   },
-  "neutral": [
-    "#f5f6f7",
-    "#e8eaec",
-    "#d2d6da",
-    "#b9bec4",
-    "#a9afb5",
-    "#959ca4",
-    "#757c84",
-    "#3a3f46",
-    "#30343a",
-    "#282b31",
-    "#1b1e22"
-  ],
   "surfaces": {
-    "panel": "#24272c",
-    "raised": "#2e3238",
-    "line": "#3a3f46",
-    "overlay": "#32373e",
-    "overlayHover": "#424850",
-    "overlayLine": "#4d545c"
+    "panel": "#27292c",
+    "raised": "#303336",
+    "field": "#18191b",
+    "hover": "#2e3134",
+    "line": "#3a3d41",
+    "overlay": "#34373b"
   }
 }

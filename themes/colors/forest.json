@@ -5,17 +5,17 @@
     "en": "Forest"
   },
   "scheme": "dark",
-  "bg": "#12170f",
-  "fg": "#e9ead2",
-  "accent": "#d4dc7a",
+  "bg": "#131612",
+  "fg": "#dfe0d3",
+  "accent": "#e6bf6a",
   "ok": "#5fbf8a",
   "warn": "#e0962e",
   "danger": "#ef5a50",
   "info": "#9cb3c9",
   "ai": "#c3a6f0",
   "done": "#7eb8e8",
-  "tint": "#5a6b2a",
-  "onAccent": "#141a0e",
+  "tint": "#5c693b",
+  "onAccent": "#1a160c",
   "series": [
     "#c3a6f0",
     "#e8907a",
@@ -25,13 +25,13 @@
     "#d8d0a8"
   ],
   "surfaces": {
-    "panel": "#192016",
-    "raised": "#222b1d",
-    "field": "#0e120b",
-    "hover": "#232d1e",
-    "line": "#2c3726",
-    "overlay": "#26301f",
-    "overlayHover": "#313d28",
-    "overlayLine": "#4a5a3a"
+    "panel": "#1b1f19",
+    "raised": "#252a22",
+    "field": "#0f110e",
+    "hover": "#262b23",
+    "line": "#2f352c",
+    "overlay": "#292e25",
+    "overlayHover": "#343b30",
+    "overlayLine": "#4e5746"
   }
 }

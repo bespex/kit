@@ -5,24 +5,18 @@
     "en": "Cliff"
   },
   "scheme": "light",
-  "bg": "#fbfdff",
-  "fg": "#111a24",
-  "accent": "#1f4f9a",
-  "ok": "#2b7a3d",
-  "warn": "#9a6700",
-  "danger": "#c4231c",
-  "info": "#0e6e8c",
-  "ai": "#7a3f9a",
-  "tint": "#5b7a99",
+  "bg": "#f1f4f4",
+  "fg": "#1c2a30",
+  "accent": "#0f6b78",
+  "ok": "#2f7d3f",
+  "warn": "#a86200",
+  "danger": "#c0392b",
+  "info": "#3a62b0",
+  "ai": "#7a4aa8",
+  "done": "#6a7a1f",
+  "tint": "#6f8f96",
   "onAccent": "#ffffff",
-  "series": [
-    "#3a6fd8",
-    "#8a4fd6",
-    "#0f8a8a",
-    "#c2417a",
-    "#4f7a1f",
-    "#5b6b80"
-  ],
+  "accentSoft": "#d3e9ea",
   "code": {
     "tag": "#1f6fd1",
     "attr": "#9a6200",
@@ -33,11 +27,11 @@
     "entity": "#0e7490"
   },
   "surfaces": {
-    "panel": "#eef3f8",
-    "raised": "#ffffff",
-    "field": "#f7fafc",
-    "hover": "#e5edf5",
-    "line": "#d7e1eb",
+    "panel": "#e6ecec",
+    "raised": "#fafcfc",
+    "field": "#f8fafa",
+    "hover": "#dde5e6",
+    "line": "#d3dcdd",
     "mark": "#fff1a8"
   }
 }

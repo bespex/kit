@@ -1,0 +1,36 @@
+{
+  "id": "dusk",
+  "name": {
+    "de": "Dämmerung",
+    "en": "Dusk"
+  },
+  "scheme": "dark",
+  "bg": "#211c27",
+  "fg": "#e4dfe2",
+  "accent": "#aab6ff",
+  "ok": "#7fd1a0",
+  "warn": "#f0b25a",
+  "danger": "#ff6f61",
+  "info": "#8fc3e8",
+  "ai": "#e2a6f0",
+  "done": "#6fd6c8",
+  "tint": "#775d85",
+  "onAccent": "#171a33",
+  "accentSoft": "#2c2a48",
+  "series": [
+    "#aab6ff",
+    "#e2a6f0",
+    "#5fc0b0",
+    "#f2a1b5",
+    "#c9a46a",
+    "#8fd18a"
+  ],
+  "surfaces": {
+    "panel": "#29232f",
+    "raised": "#332c3a",
+    "field": "#1a161e",
+    "hover": "#302937",
+    "line": "#423a48",
+    "overlay": "#2e2734"
+  }
+}
