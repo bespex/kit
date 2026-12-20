@@ -316,7 +316,7 @@ keine Zahl.
 
 | Thema | Regel |
 |---|---|
-| Gerüst | Kopf mit Marke, Strich und leichtem Titel; Leiste als ruhiger Streifen mit Haarlinie; Tropfen in der Mitte (A34, A35, A38) |
+| Gerüst | Kopf mit Marke, Strich und leichtem Titel; Leiste als ruhiger Streifen mit Haarlinie; Tropfen in der Mitte (A34, A35, A38). In breiten Fenstern (ab 600 dp: Handy quer, Tablet) kein Kopf, die Leiste steht links unter dem Zeichen der App, die Breite trägt zwei Spalten oder eine rechte Spalte: `BREITE-FENSTER.md` |
 | Farbe | je App eine Akzentfarbe (Tasqlet Rostrot, Maillet Petrol). Zustandsfarben in beiden gleich: grün erledigt, bernstein wartet, rot Fehler. Nie Farbe allein, immer ein Wort dazu |
 | Schrift | deine Worte in Serife, alles, was die App sagt, in der Systemschrift (A37) |
 | Karten | gleiche Rundung, weicher Schatten; die Fokus-Karte mit Akzentkante und warmem Schein (A33) |

@@ -1,7 +1,8 @@
 # be spex kit
 
-What more than one be spex app shares (README.md); what comes next in ROADMAP.md (open questions and tasks in TODO.md, ideas in IDEAS.md). First part:
-`themes/` (`@bespex/themes`, see themes/README.md).
+What more than one be spex app shares (README.md); what comes next in ROADMAP.md (open questions and tasks in TODO.md, ideas in IDEAS.md). Parts:
+`themes/` (`@bespex/themes`, see themes/README.md) and `android/` (Compose code for wide windows, copied into each app,
+see android/README.md and docs/bedienkonzept/BREITE-FENSTER.md).
 
 ## Rules
 
@@ -11,6 +12,8 @@ What more than one be spex app shares (README.md); what comes next in ROADMAP.md
 - `themes/dist/` and `themes/src/data.gen.ts` are generated and checked in: after every change to
   `themes/src`, `themes/colors` or `themes/styles` run `npm run build` and `npm run check`.
 - Node 22 via nvm (`export NVM_DIR=~/.local/share/nvm; . $NVM_DIR/nvm.sh`); the system node is too old.
+- `android/src/*.kt` is the only place to change the shared Compose code; apps hold generated copies. After a change raise
+  `android/VERSION` and run `android/sync.sh <app source root> <package>` per app (`--check` compares without writing).
 - Gallery: `npm run gallery`, then http://localhost:4380/themes/gallery/ (`?theme=…&style=…`).
 
 ## Commits
@@ -18,7 +21,7 @@ What more than one be spex app shares (README.md); what comes next in ROADMAP.md
 - Author and committer **Bert Speckels <skrrytch@speckels.net>** (local git config).
 - No AI hints in any form: no `Co-Authored-By` for Claude, no `Claude-Session`, no "Generated with
   Claude Code", in commits and pull requests. The local `commit-msg` hook rejects them.
-- Commit only when asked. Tags per part (`themes-v…`, `desktop-v…`), pushed only when asked.
+- Commit only when asked. Tags per part (`themes-v…`, `desktop-v…`, `android-v…`), pushed only when asked.
 
 ## Tasks, ideas, roadmap
 
