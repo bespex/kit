@@ -67,7 +67,7 @@ Status: offen
 Ziel: Dünne Helfer statt eines Rahmens; die App baut Menü und Verhalten weiter selbst. Nicht im Crate: Menüs, globale Tastenkürzel (Tauri-Plugin genügt).
 Voraussetzung: K9 (Fensterform)
 
-- [ ] **Tray:** ksni-Gerüst, Icons in den Größen des Protokolls (`rgba_to_argb`, Verkleinern), die Zustandsmarken nach `../GESTALTUNG.md` §8 an genau einer Stelle (Zahl-Pille, Zustandspunkt, Tasse), Prüfung auf einen Tray-Host, Rückfall ohne Host (GNOME ohne Erweiterung). Heute dreifach in Tasqlet `tray.rs`, CodeDeck `tray.rs`/`icon.rs`, Maillet `app/tray.rs`.
+- [ ] **Tray:** ksni-Gerüst, Icons in den Größen des Protokolls (`rgba_to_argb`, Verkleinern), die Zustandsmarken nach `docs/GESTALTUNG.md` §8 an genau einer Stelle (Zahl-Pille, Zustandspunkt, Tasse), Prüfung auf einen Tray-Host, Rückfall ohne Host (GNOME ohne Erweiterung). Heute dreifach in Tasqlet `tray.rs`, CodeDeck `tray.rs`/`icon.rs`, Maillet `app/tray.rs`.
 - [ ] **Plattform:** X11 oder Wayland, Desktop, Fenster nach vorn holen unter X11 (Tasqlet/CodeDeck `platform.rs`, CodeDeck `window.rs`).
 - [ ] **Einzelinstanz und Socket:** `$XDG_RUNTIME_DIR/bespex/<app>.sock`, Protokoll aus `docs/interop.md` (Tasqlet `instance.rs`, CodeDeck `hub.rs`).
 - [ ] **Konfiguration:** `~/.config/<app>/`, atomar schreiben, Migration alter Formate.
