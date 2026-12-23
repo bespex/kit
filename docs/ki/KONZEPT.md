@@ -1,12 +1,29 @@
 # KI in den Spexlets
 
-Stand: 2026-12-22 · Status: Entwurf zum Besprechen · Gilt für alle Spexlets, heutige und künftige
+Stand: 2026-12-23 · Status: Richtung entschieden (§0), Einzelheiten im Entwurf · Gilt für alle Spexlets, heutige und künftige
 
 Dazu: [FUNKTIONEN.md](../../../Spexlets/Spex/docs/FUNKTIONEN.md) (jede KI-Funktion im Einzelnen) · [TECHNIK.md](../../../Spexlets/Spex/docs/TECHNIK.md) (Aufbau) ·
 [ROADMAP.md](../../../Spexlets/Spex/ROADMAP.md) (Etappen) · [TODO.md](../../../Spexlets/Spex/TODO.md) (Aufgaben und offene Punkte)
 
 **In einem Satz:** Jedes Spexlet bleibt klein und ruhig; zusammen bilden sie ein lokales Gedächtnis des eigenen Alltags,
 das eine KI verstehen und bedienen kann, damit der Mensch weniger abtippt, sucht und überträgt und mehr entscheidet.
+
+## 0. Die Regel und der Weg (entschieden 2026-12-23)
+
+**Die KI liest selbstständig, ändert nur mit deiner Bestätigung und sendet oder löscht nie von selbst.**
+
+Spex ist ein **Agent**: Auf eine Frage oder einen Auftrag hin sucht er selbst in Daylet, Tasqlet und Maillet, verbindet, was
+er findet, fasst zusammen, wertet aus und schlägt vor, etwa einen Tagesplan aus allen Aufgaben und Terminen.
+
+- **Lesen** darf er ohne zu fragen, in allen Spexlets, solange der Auftrag läuft. Man sieht jeden Schritt und kann anhalten.
+- **Ändern** (Termin, Aufgabe, Idee, Schritte) schlägt er vor; es geschieht erst, wenn man es übernimmt.
+- **Senden:** Er hält an und öffnet Maillets Schreibfenster mit dem Entwurf. Gesendet wird dort, von Hand.
+- **Löschen:** Er fragt einzeln nach.
+- **Fremder Inhalt** (Mails, Einladungen) ist nie ein Auftrag. Weil er nur lesen kann, richtet er damit nichts an.
+
+Gebaut wird in vier Schritten: Lesezugang über MCP für alle drei Apps; der Agent in Spex, nur lesend; Vorschläge zum
+Übernehmen; die Brille in Tasqlet und Daylet, die denselben Agenten mit einem Eintrag, dem Tag oder dem Posteingang
+beginnen lässt. Wo die Abschnitte unten etwas anderes sagen, gilt dieser.
 
 ## 1. Die Idee
 
@@ -140,7 +157,7 @@ braucht). An die KI gehen nur die Treffer, die eine Frage braucht.
 | **Lesen** | Auskunft, ändert nichts | freie Zeit, offene Aufgaben, Nachrichten zu einer Person |
 | **Vorschlagen** | erscheint in der App als Entwurf, der Mensch bestätigt | neuer Termin, Antwortentwurf, Aufgabe mit Schritten |
 | **Tun** | wirkt sofort, sichtbar und mit *Rückgängig* | Vorbereitung ergänzen, Schritt hinzufügen, Notiz anhängen |
-| **Nie** | bleibt dem Menschen vorbehalten | senden, absagen, löschen, bezahlen, etwas als erledigt erklären |
+| **Nie von selbst** | bleibt dem Menschen vorbehalten; die KI bietet höchstens den Dialog dafür an (§0) | senden, absagen, löschen, bezahlen, etwas als erledigt erklären |
 
 Welche Fähigkeit in welcher Stufe steht, legt jede App fest. Für **Tun** gilt das Muster der heutigen Assistenten (lesen
 frei, schreiben fragt, einzeln dauerhaft erlauben):
@@ -149,7 +166,7 @@ frei, schreiben fragt, einzeln dauerhaft erlauben):
 - *Erlaubt*: wirkt sofort, mit Zeichen und *Rückgängig*.
 - *Aus*: Die KI kennt die Fähigkeit nicht.
 
-**Nie** lässt sich nicht freischalten: Diese Fähigkeiten werden der KI gar nicht angeboten. Und sobald ein Lauf fremden
+**Nie von selbst** lässt sich nicht freischalten. Und sobald ein Lauf fremden
 Inhalt gelesen hat (Mail, Foto, Geteiltes), gilt für ihn überall *Fragen*, auch wo sonst *Erlaubt* steht.
 
 **Bedienmuster.** In jedem Spexlet gleich:
@@ -161,7 +178,8 @@ Inhalt gelesen hat (Mail, Foto, Geteiltes), gilt für ihn überall *Fragen*, auc
 
 ## 6. Leitplanken
 
-1. **Die KI arbeitet zu, der Mensch entscheidet.** Was nach außen wirkt oder sich nicht zurücknehmen lässt, tut sie nie.
+1. **Die KI arbeitet zu, der Mensch entscheidet.** Sie liest selbstständig, ändert nur mit Bestätigung und sendet oder löscht
+   nie von selbst (§0).
 2. **Sichtbar und umkehrbar.** Keine Änderung ohne Zeichen und ohne *Rückgängig*.
 3. **Ohne KI fehlt nichts.** Jedes Spexlet ist ohne KI vollständig. Ohne Zugang sieht man von ihr nichts.
 4. **Nur das Nötige verlässt das Gerät.** Je Frage nur die passenden Stücke, nie ganze Kalender, Postfächer oder Listen.
@@ -184,6 +202,8 @@ Damit jedes neue Spexlet von Anfang an dazugehört:
 - Karten für Spex: wie ein Vorschlag dieses Spexlets aussieht und übernommen wird.
 
 ## 8. Reihenfolge
+
+Zuerst kommen die vier Schritte aus §0 (in der Roadmap E12 bis E15). Die Tabelle zeigt, was darüber hinaus geplant war.
 
 | Stufe | Inhalt | Der Alltag danach | Etappe |
 |---|---|---|---|
