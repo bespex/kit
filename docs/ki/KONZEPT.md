@@ -45,6 +45,8 @@ gibt es nie doppelt.
 | Kalender, Aufgaben, Mails | Daylet, Tasqlet, Maillet (eigenes MCP oder Socket) | an |
 | Aktivitäten | ActivityWatch, von Spex übersetzt | aus |
 | Laptop | feste, nur lesende Fragen: Speicher, Programme, Dienste, Fehlerprotokoll | aus |
+| Dokumente | Paperless; die KI erfährt nur die Zahl der Treffer, Stellen liest sie nach Rückfrage | aus |
+| Fotos | Immich; die KI erfährt nur die Zahl der Treffer, nie ein Bild | aus |
 | Internet | die eigene Suche der KI, in einer getrennten Anfrage nur mit der Suchfrage | aus |
 
 - Jede Quelle lässt sich im Fenster abschalten. Braucht eine Frage eine ausgeschaltete, sagt die Antwort das.
