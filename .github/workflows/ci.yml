@@ -9,14 +9,18 @@ permissions:
   contents: read
 
 jobs:
-  spexlet:
+  rust:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: rustup toolchain install stable --profile minimal --component rustfmt,clippy && rustup default stable
       - run: cargo fmt --all --check
       - run: cargo clippy --locked --all-targets -- -D warnings
+      # the calendar and contacts server the tests of dav/ run against
+      - run: pipx install radicale==3.9.3
       - run: cargo test --locked
+        env:
+          BESPEX_DAV_REQUIRED: "1"
 
   themes:
     runs-on: ubuntu-24.04

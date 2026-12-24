@@ -16,6 +16,8 @@ see android/README.md and docs/bedienkonzept/BREITE-FENSTER.md).
   `android/VERSION` and run `android/sync.sh <app source root> <package>` per app (`--check` compares without writing).
 - `spexlet/` (Rust): after a change `cargo fmt --all`, `cargo clippy --all-targets -- -D warnings`, `cargo test`. It implements
   `docs/interop.md` and `docs/mcp.md`; change both together. Requests and answers stay readable for older apps.
+- `dav/` (Rust): the same checks; the tests start a Radicale (`radicale` or `pipx`; `BESPEX_DAV_REQUIRED=1` fails without one).
+  Apps keep `Cards` on disk, so its form stays readable. `dav/update-data.sh` renews the shipped provider list before a release.
 - Gallery: `npm run gallery`, then http://localhost:4380/themes/gallery/ (`?theme=…&style=…`).
 
 ## Commits
@@ -23,7 +25,7 @@ see android/README.md and docs/bedienkonzept/BREITE-FENSTER.md).
 - Author and committer **Bert Speckels <skrrytch@speckels.net>** (local git config).
 - No AI hints in any form: no `Co-Authored-By` for Claude, no `Claude-Session`, no "Generated with
   Claude Code", in commits and pull requests. The local `commit-msg` hook rejects them.
-- Commit only when asked. Tags per part (`themes-v…`, `spexlet-v…`, `desktop-v…`, `android-v…`), pushed only when asked.
+- Commit only when asked. Tags per part (`themes-v…`, `spexlet-v…`, `dav-v…`, `desktop-v…`, `android-v…`), pushed only when asked.
 
 ## Tasks, ideas, roadmap
 

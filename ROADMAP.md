@@ -77,13 +77,13 @@ Voraussetzung: K7 (`docs/interop.md`, `docs/mcp.md`)
 Prüfung: Alle vier Apps nutzen das Crate, keine hat mehr einen eigenen MCP-Server (Spex behält seinen MCP-Client für Apps, die nicht laufen, und seinen eigenen Socket, weil dort Anfragen abbrechbar sind); Spex mit einer älteren App bietet nur an, was diese kann.
 
 ## K11: Crate `bespex-dav`
-Status: offen
+Status: gebaut (`dav/` 0.1.0), Daylet umgestellt; Maillet folgt mit seinen Kontakten (dort T147)
 Ziel: CalDAV, CardDAV und Kontakte sind einmal gebaut; Daylet und Maillet nutzen sie (`docs/ZUSAMMENSPIEL.md` §3.2).
 Voraussetzung: keine
 
-- [ ] `daylet-dav` aus Daylet übernehmen, samt Tests gegen Radicale.
-- [ ] Adressbücher lesen (aus `daylet-view/src/dav.rs`): nur Geändertes holen, letzter Stand auf der Platte, `Contact` mit Name, Mailadressen, Telefon, Anschrift, Geburtstag, `UID`.
-- [ ] Anbieterliste `Data/dav-providers/v1` laden (aus `daylet-view/src/providers.rs`).
+- [x] `daylet-dav` aus Daylet übernehmen, samt Tests gegen Radicale.
+- [x] Adressbücher lesen (aus `daylet-view/src/dav.rs`): nur Geändertes holen, letzter Stand auf der Platte, `Contact` mit Name, Mailadressen, Telefon, Anschrift, Geburtstag, `UID`.
+- [x] Anbieterliste `Data/dav-providers/v1` laden (aus `daylet-view/src/providers.rs`).
 
 Prüfung: Daylet läuft mit dem Crate wie vorher; ein kleines Beispiel liest Kontakte ohne Daylet.
 
