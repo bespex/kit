@@ -77,7 +77,7 @@ Voraussetzung: K7 (`docs/interop.md`, `docs/mcp.md`)
 Prüfung: Alle vier Apps nutzen das Crate, keine hat mehr einen eigenen MCP-Server (Spex behält seinen MCP-Client für Apps, die nicht laufen, und seinen eigenen Socket, weil dort Anfragen abbrechbar sind); Spex mit einer älteren App bietet nur an, was diese kann.
 
 ## K11: Crate `bespex-dav`
-Status: gebaut (`dav/` 0.1.0), Daylet umgestellt; Maillet folgt mit seinen Kontakten (dort T147)
+Status: gebaut (`dav/` 0.1.0), Daylet umgestellt, Maillet nutzt es für sein Adressbuch
 Ziel: CalDAV, CardDAV und Kontakte sind einmal gebaut; Daylet und Maillet nutzen sie (`docs/ZUSAMMENSPIEL.md` §3.2).
 Voraussetzung: keine
 

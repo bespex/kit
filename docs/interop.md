@@ -63,7 +63,8 @@ taken: two apps on the same data would overwrite each other.
 
 ## Accounts
 
-`~/.config/bespex/accounts.json` lets one app offer an account another one has set up. *Planned; in no app yet.*
+`~/.config/bespex/accounts.json` lets one app offer an account another one has set up. Daylet and Maillet write their
+accounts there; Maillet offers those of Daylet for its address book.
 
 ```json
 {
@@ -71,7 +72,7 @@ taken: two apps on the same data would overwrite each other.
   "accounts": [{
     "app": "daylet",
     "id": "…",
-    "provider": "mailbox.org",
+    "provider": "mailbox-org",
     "user": "…",
     "addresses": ["…"],
     "services": [{ "kind": "carddav", "at": "https://…" }],

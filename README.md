@@ -8,7 +8,7 @@ needs, at a version it chooses.
 | [`themes/`](themes/) | Colour themes and styles as data, the rules that derive and check them, CSS variables, the picker `<sx-appearance>` | Tasqlet; CodeDeck, Maillet and the Qiew apps follow |
 | `ui/` (planned) | `@bespex/ui`: the building blocks of the tray windows as CSS classes over the theme roles, no JavaScript | Tasqlet, Maillet |
 | [`spexlet/`](spexlet/) | Rust crate `bespex-spexlet`: one running instance with its socket, MCP server, finding and asking the other apps, offered accounts; after [`docs/interop.md`](docs/interop.md) and [`docs/mcp.md`](docs/mcp.md) | Daylet, Tasqlet, Maillet, Spex |
-| [`dav/`](dav/) | Rust crate `bespex-dav`: CalDAV/CardDAV client, the contacts of an account, the services that can be set up from an e-mail address | Daylet; Maillet follows |
+| [`dav/`](dav/) | Rust crate `bespex-dav`: CalDAV/CardDAV client, the contacts of an account, the services that can be set up from an e-mail address | Daylet, Maillet |
 | `desktop/` (planned) | Rust crate `bespex-desktop`: tray icon with status marks, X11/Wayland and desktop detection, config files, autostart | Tasqlet, CodeDeck, Maillet |
 | [`android/`](android/) | Compose building blocks for wide windows (rail at the left, sub view rail, two columns, widths), after [`docs/bedienkonzept/BREITE-FENSTER.md`](docs/bedienkonzept/BREITE-FENSTER.md); copied into each app by `android/sync.sh` | Maillet; Tasqlet and Daylet follow |
 | [`docs/shared-config.md`](docs/shared-config.md) | Settings every app shares in `~/.config/bespex/`: the preferred programs for viewing and editing (`apps.json`) | CodeDeck, FileDeck |
