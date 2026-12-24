@@ -5,6 +5,7 @@
 //!   collection through `sync-collection` (RFC 6578) with a fallback on the ctag.
 //! - [`Account`]: the access, found from what the user typed.
 //! - [`contacts`]: all contacts of an account, fetching only what changed.
+//! - [`find`]: the tool `find_contact`, people to a name for an assistant.
 //! - [`providers`]: the services that can be set up from an e-mail address alone.
 //!
 //! What a calendar entry means is up to the app. Everything is blocking; the app decides on which
@@ -13,6 +14,7 @@
 
 mod account;
 pub mod contacts;
+pub mod find;
 pub mod providers;
 #[cfg(feature = "testing")]
 pub mod testing;

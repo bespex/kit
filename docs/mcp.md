@@ -30,11 +30,12 @@
 
 ## Shared names
 
-The same word means the same in every app. All *planned*; none is built yet.
+The same word means the same in every app. `find_contact` is in Daylet and Maillet (`bespex_dav::find`), the others
+are *planned*.
 
 | Tool | Meaning | Audience |
 |---|---|---|
-| `find_contact` | people to a name, few, with their `UID`; never the whole address book | everyone |
+| `find_contact` | people to a name (`query`), at most 5, with their `UID` as `id` and only the `fields` asked for; never the whole address book | everyone |
 | `busy` | busy times, without title and place | everyone |
 | `draft` | opens the app's form, filled in; nothing is saved | family |
 | `open` | shows the entry with this address | family |

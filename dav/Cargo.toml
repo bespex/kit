@@ -1,6 +1,6 @@
 [package]
 name = "bespex-dav"
-version = "0.1.0"
+version = "0.2.0"
 description = "A small CalDAV/CardDAV client, the contacts of an account, and the services known by name"
 license.workspace = true
 edition.workspace = true
