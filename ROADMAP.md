@@ -64,7 +64,7 @@ Voraussetzung: `docs/interop.md` mit der ersten Übergabe (Tasqlet 3.4), `docs/m
 Prüfung: Die drei Dokumente liegen in `docs/`, die betroffenen Apps verweisen darauf.
 
 ## K10: Crate `bespex-spexlet`
-Status: in Arbeit (`spexlet/` gebaut und geprüft, noch in keiner App)
+Status: gebaut (`spexlet/` 0.1.0), in den vier Apps noch nicht veröffentlicht
 Ziel: Die Apps sprechen über denselben Baustein miteinander und mit Assistenten (`docs/ZUSAMMENSPIEL.md` §4). Löst die Teile Socket und MCP aus K6 heraus.
 Voraussetzung: K7 (`docs/interop.md`, `docs/mcp.md`)
 
@@ -72,9 +72,9 @@ Voraussetzung: K7 (`docs/interop.md`, `docs/mcp.md`)
 - [x] **MCP:** der App-neutrale stdio-Server, heute dreimal fast gleich (`mcp.rs` in Tasqlet, Daylet, Maillet). Eine Werkzeugliste je App, erreichbar über den Socket und über `<app> mcp`.
 - [x] **Geschwister:** finden, starten und nach ihren Werkzeugen fragen; was eine App nicht kann, wird nicht angeboten.
 - [x] **Konten:** `accounts.json` lesen und schreiben.
-- [ ] Umstellen, eine App nach der anderen: Daylet, Tasqlet, Maillet, Spex. Voraussetzung: Tag `spexlet-v0.1.0` veröffentlicht. Beim Umzug auch die alte Sperre der App nehmen, sonst laufen nach einem Update zwei Fassungen auf denselben Daten.
+- [x] Umstellen, eine App nach der anderen: Daylet, Tasqlet, Maillet, Spex. Voraussetzung: Tag `spexlet-v0.1.0` veröffentlicht. Beim Umzug auch die alte Sperre der App nehmen, sonst laufen nach einem Update zwei Fassungen auf denselben Daten.
 
-Prüfung: Alle vier Apps nutzen das Crate, keine hat mehr ein eigenes `mcp.rs`; Spex mit einer älteren App bietet nur an, was diese kann.
+Prüfung: Alle vier Apps nutzen das Crate, keine hat mehr einen eigenen MCP-Server (Spex behält seinen MCP-Client für Apps, die nicht laufen, und seinen eigenen Socket, weil dort Anfragen abbrechbar sind); Spex mit einer älteren App bietet nur an, was diese kann.
 
 ## K11: Crate `bespex-dav`
 Status: offen

@@ -54,8 +54,8 @@ code 2) to `--plain` and `--name`; then call it without them.
 | `{"cmd":"tools"}` | the list of tools, each as MCP describes it |
 | `{"cmd":"call","name":"…","arguments":{…}}` | the result of that tool |
 
-Today only Maillet and Spex are at this place. Maillet answers `show` and `tools` and has a command of its own for
-each tool; Daylet and Tasqlet have folders and formats of their own (stage K10).
+Daylet, Tasqlet and Maillet answer all of these. Spex asks them this way; its own socket has the same place and form,
+but requests of its own, since it offers no tools.
 
 **While an app moves there**, a version from before may still run, for example right after an update. The new one
 therefore also takes the old lock of its app before it starts, and hands over to the old one if that is
