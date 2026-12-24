@@ -1,0 +1,8 @@
+[workspace]
+members = ["spexlet"]
+resolver = "3"
+
+[workspace.package]
+license = "MIT"
+edition = "2024"
+rust-version = "1.90"

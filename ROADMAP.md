@@ -48,31 +48,31 @@ Voraussetzung: keine (entschieden mit dem Nutzer am 2026-11-26; Entwürfe in `.s
 Prüfung: Beide Apps nutzen `@bespex/ui`; beide nacheinander öffnen, jeden Ablauf einmal mit Tastatur und einmal mit Maus, in Popover und Seitenleiste, mit dem Tray links und rechts.
 
 ## K7: Gemeinsame Dokumente
-Status: offen
+Status: in Arbeit (interop und mcp geschrieben, glossary offen)
 Ziel: Schnittstellen, MCP und Begriffe zwischen den Apps sind einmal beschrieben.
 Voraussetzung: `docs/interop.md` mit der ersten Übergabe (Tasqlet 3.4), `docs/mcp.md` mit Tasqlets MCP-Server (Tasqlet-Plan 2.7)
 
-- [ ] `docs/interop.md`:
+- [x] `docs/interop.md`:
   - Kommandozeilen als Vertrag, mit `--json`; zuerst `tasqlet add "…" --link …`.
   - Adressen über `x-scheme-handler` in der `.desktop`-Datei: `mid:<Message-ID>` für Mails (Maillet), `daylet://event/<UID>/<Tag>`, `tasqlet://item/<id>`. Ein Chip in Tasqlet öffnet die Mail in Maillet.
   - Konten anbieten: `~/.config/bespex/accounts.json` nennt Anbieter, Benutzer, Adressen, Dienste und den Eintrag im Schlüsselbund, nie das Passwort. Eine App liest es erst nach dem Klick und behält ihre eigene Kopie (`docs/ZUSAMMENSPIEL.md` §3.3).
   - Erkennen, ob eine App installiert ist; „An Tasqlet“ erscheint nur dann.
   - Richtung: Eine Mail wird in Tasqlet zur Quelle einer Aufgabe, die Aufgabe lebt dann in Tasqlet. Verknüpfungen speichert der Verweisende, die Gegenrichtung wird mit `links` gefragt (`docs/ZUSAMMENSPIEL.md` §4.3).
-- [ ] `docs/mcp.md` nach dem Vorbild von Tasqlet 2.7: Unterbefehl `<app> mcp` über stdio als Client des App-Sockets, ohne laufende App direkt auf den Dateien; die KI sieht nur, was der Nutzer ausgewählt hat (Tasqlet: die Aufgabe im Fokus); Schreibwerkzeuge nur auf Wunsch, mit ID-Prüfung; jede KI-Änderung sichtbar und rückgängig zu machen (Tasqlet D50); getrennte Server je App.
+- [x] `docs/mcp.md` nach dem Vorbild von Tasqlet 2.7: Unterbefehl `<app> mcp` über stdio als Client des App-Sockets, ohne laufende App direkt auf den Dateien; die KI sieht nur, was der Nutzer ausgewählt hat (Tasqlet: die Aufgabe im Fokus); Schreibwerkzeuge nur auf Wunsch, mit ID-Prüfung; jede KI-Änderung sichtbar und rückgängig zu machen (Tasqlet D50); getrennte Server je App.
 - [ ] `docs/glossary.md`: Begriff, de, en, Bedeutung, App. Erste Einträge: Farbthema, Stil, Tray, Einstellungen, Aufgabe und Idee (Tasqlet), **Vorgang** (Maillet: eine Mail, die noch Arbeit braucht; ersetzt dort „Task“, die Ordner `Tasks/…` werden umbenannt).
 
 Prüfung: Die drei Dokumente liegen in `docs/`, die betroffenen Apps verweisen darauf.
 
 ## K10: Crate `bespex-spexlet`
-Status: offen
+Status: in Arbeit (`spexlet/` gebaut und geprüft, noch in keiner App)
 Ziel: Die Apps sprechen über denselben Baustein miteinander und mit Assistenten (`docs/ZUSAMMENSPIEL.md` §4). Löst die Teile Socket und MCP aus K6 heraus.
 Voraussetzung: K7 (`docs/interop.md`, `docs/mcp.md`)
 
-- [ ] **Einzelinstanz und Socket:** `$XDG_RUNTIME_DIR/bespex/<app>.sock`; ein eigener Datenordner (Tests) bekommt einen eigenen Socket (Daylet, Tasqlet, Maillet `instance.rs`, CodeDeck `hub.rs`).
-- [ ] **MCP:** der App-neutrale stdio-Server, heute dreimal fast gleich (`mcp.rs` in Tasqlet, Daylet, Maillet). Eine Werkzeugliste je App, erreichbar über den Socket und über `<app> mcp`.
-- [ ] **Geschwister:** finden, starten und nach ihren Werkzeugen fragen; was eine App nicht kann, wird nicht angeboten.
-- [ ] **Konten:** `accounts.json` lesen und schreiben.
-- [ ] Umstellen, eine App nach der anderen: Daylet, Tasqlet, Maillet, Spex.
+- [x] **Einzelinstanz und Socket:** `$XDG_RUNTIME_DIR/bespex/<app>.sock`; ein eigener Datenordner (Tests) bekommt einen eigenen Socket (Daylet, Tasqlet, Maillet `instance.rs`, CodeDeck `hub.rs`).
+- [x] **MCP:** der App-neutrale stdio-Server, heute dreimal fast gleich (`mcp.rs` in Tasqlet, Daylet, Maillet). Eine Werkzeugliste je App, erreichbar über den Socket und über `<app> mcp`.
+- [x] **Geschwister:** finden, starten und nach ihren Werkzeugen fragen; was eine App nicht kann, wird nicht angeboten.
+- [x] **Konten:** `accounts.json` lesen und schreiben.
+- [ ] Umstellen, eine App nach der anderen: Daylet, Tasqlet, Maillet, Spex. Voraussetzung: Tag `spexlet-v0.1.0` veröffentlicht. Beim Umzug auch die alte Sperre der App nehmen, sonst laufen nach einem Update zwei Fassungen auf denselben Daten.
 
 Prüfung: Alle vier Apps nutzen das Crate, keine hat mehr ein eigenes `mcp.rs`; Spex mit einer älteren App bietet nur an, was diese kann.
 

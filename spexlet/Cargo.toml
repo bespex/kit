@@ -1,0 +1,22 @@
+[package]
+name = "bespex-spexlet"
+version = "0.1.0"
+description = "How the Spexlets talk to each other and to assistants"
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+default = ["mcp"]
+# `<app> mcp`: the same tools for assistants of others, over stdin and stdout.
+mcp = ["dep:rmcp", "dep:tokio"]
+
+[dependencies]
+rmcp = { version = "3.12.1", default-features = false, features = ["server", "transport-io"], optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt"], optional = true }
+
+[dev-dependencies]
+tempfile = "3"
