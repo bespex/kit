@@ -37,7 +37,7 @@ gebaut**: 0.1, Abschnitt 9 und die Stellen, die darauf verweisen. Einzelheiten j
 | Angefangene Aufgaben | nur die Marke (halb gefüllter Ring); ein Hinweis frühestens nach einer Woche Alltag | R4 |
 | Belohnung | belohnt wird das Abschließen: in Tasqlet jede Aufgabe, in Maillet vor allem der leere Eingang | M6, R7, R9 |
 | „Heute erledigt“ / „Heute entschieden“ | leise Zahl als Bestätigung, keine Auswertung | M7, R8 |
-| Brücke von Maillet nach Tasqlet | vorerst nur eine Faustregel (9.4); die Übergabe später und nur am Desktop | M9, R3 |
+| Brücke von Maillet nach Tasqlet | die Faustregel (9.4), seit 2026-12-24 dazu die direkte Übergabe *Als Aufgabe*, zuerst am Desktop (`../ZUSAMMENSPIEL.md` §5) | M9, R3 |
 
 ## 1. Das gemeinsame Modell
 
@@ -399,4 +399,5 @@ erst an, wenn du das Konzept freigibst.
 ### 9.4 Mail oder Aufgabe
 
 Faustregel für alle, die beide Apps nutzen: Was sich durch Antworten erledigt, bleibt in Maillet unter Gemerkt. Was
-Arbeit braucht, wird eine Aufgabe in Tasqlet, und die Mail ist erledigt. Nichts wird in beiden Apps geführt.
+Arbeit braucht, wird eine Aufgabe in Tasqlet, und die Mail ist erledigt. Nichts wird in beiden Apps geführt. *Weitergeben* › *Als Aufgabe* legt sie an und merkt
+sich die Mail als Arbeitsmittel (entschieden 2026-12-24, `../ZUSAMMENSPIEL.md`).

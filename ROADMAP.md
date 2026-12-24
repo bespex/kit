@@ -3,8 +3,8 @@
 <!-- Status: [ ] offen, [~] in Arbeit, [x] erledigt. Etappen in Reihenfolge der Umsetzung. -->
 
 Ziel: Was mehrere be-spex-Apps teilen (Farbthemen, Stile, Rahmen der Tray-Apps, Desktop-Helfer, gemeinsame Dokumente), liegt im Kit und wird von den Apps genutzt.
-Grundsatz: Ins Kit kommt nur, was mindestens zwei Apps wirklich nutzen. Nicht gebaut werden: geteilter i18n-Code, eine MCP-Bibliothek, gemeinsame Popover-Logik oder -Komponente, ein Rahmen für Einstellungsseiten. Gemeinsam sind dagegen Aufbau und Bedienung der Tray-Fenster (K9), als Beschreibung und CSS-Bausteine ohne JavaScript.
-Stand: 2026-11-27
+Grundsatz: Ins Kit kommt nur, was mindestens zwei Apps wirklich nutzen. Nicht gebaut werden: geteilter i18n-Code, gemeinsame Popover-Logik oder -Komponente, ein Rahmen für Einstellungsseiten. Gemeinsam sind dagegen Aufbau und Bedienung der Tray-Fenster (K9), als Beschreibung und CSS-Bausteine ohne JavaScript.
+Stand: 2026-12-24
 
 ## K1–K4: Farbthemen und Stile (`themes/` 0.1.0)
 Status: erledigt
@@ -54,13 +54,38 @@ Voraussetzung: `docs/interop.md` mit der ersten Übergabe (Tasqlet 3.4), `docs/m
 
 - [ ] `docs/interop.md`:
   - Kommandozeilen als Vertrag, mit `--json`; zuerst `tasqlet add "…" --link …`.
-  - URL-Schemata über `x-scheme-handler` in der `.desktop`-Datei: `maillet://message/<id>`, `tasqlet://item/<id>`. Ein Chip in Tasqlet öffnet die Mail in Maillet.
+  - Adressen über `x-scheme-handler` in der `.desktop`-Datei: `mid:<Message-ID>` für Mails (Maillet), `daylet://event/<UID>/<Tag>`, `tasqlet://item/<id>`. Ein Chip in Tasqlet öffnet die Mail in Maillet.
+  - Konten anbieten: `~/.config/bespex/accounts.json` nennt Anbieter, Benutzer, Adressen, Dienste und den Eintrag im Schlüsselbund, nie das Passwort. Eine App liest es erst nach dem Klick und behält ihre eigene Kopie (`docs/ZUSAMMENSPIEL.md` §3.3).
   - Erkennen, ob eine App installiert ist; „An Tasqlet“ erscheint nur dann.
-  - Richtung: Eine Mail wird in Tasqlet zur Quelle einer Aufgabe, die Aufgabe lebt dann in Tasqlet. Rückweg und Kopplung später.
+  - Richtung: Eine Mail wird in Tasqlet zur Quelle einer Aufgabe, die Aufgabe lebt dann in Tasqlet. Verknüpfungen speichert der Verweisende, die Gegenrichtung wird mit `links` gefragt (`docs/ZUSAMMENSPIEL.md` §4.3).
 - [ ] `docs/mcp.md` nach dem Vorbild von Tasqlet 2.7: Unterbefehl `<app> mcp` über stdio als Client des App-Sockets, ohne laufende App direkt auf den Dateien; die KI sieht nur, was der Nutzer ausgewählt hat (Tasqlet: die Aufgabe im Fokus); Schreibwerkzeuge nur auf Wunsch, mit ID-Prüfung; jede KI-Änderung sichtbar und rückgängig zu machen (Tasqlet D50); getrennte Server je App.
 - [ ] `docs/glossary.md`: Begriff, de, en, Bedeutung, App. Erste Einträge: Farbthema, Stil, Tray, Einstellungen, Aufgabe und Idee (Tasqlet), **Vorgang** (Maillet: eine Mail, die noch Arbeit braucht; ersetzt dort „Task“, die Ordner `Tasks/…` werden umbenannt).
 
 Prüfung: Die drei Dokumente liegen in `docs/`, die betroffenen Apps verweisen darauf.
+
+## K10: Crate `bespex-spexlet`
+Status: offen
+Ziel: Die Apps sprechen über denselben Baustein miteinander und mit Assistenten (`docs/ZUSAMMENSPIEL.md` §4). Löst die Teile Socket und MCP aus K6 heraus.
+Voraussetzung: K7 (`docs/interop.md`, `docs/mcp.md`)
+
+- [ ] **Einzelinstanz und Socket:** `$XDG_RUNTIME_DIR/bespex/<app>.sock`; ein eigener Datenordner (Tests) bekommt einen eigenen Socket (Daylet, Tasqlet, Maillet `instance.rs`, CodeDeck `hub.rs`).
+- [ ] **MCP:** der App-neutrale stdio-Server, heute dreimal fast gleich (`mcp.rs` in Tasqlet, Daylet, Maillet). Eine Werkzeugliste je App, erreichbar über den Socket und über `<app> mcp`.
+- [ ] **Geschwister:** finden, starten und nach ihren Werkzeugen fragen; was eine App nicht kann, wird nicht angeboten.
+- [ ] **Konten:** `accounts.json` lesen und schreiben.
+- [ ] Umstellen, eine App nach der anderen: Daylet, Tasqlet, Maillet, Spex.
+
+Prüfung: Alle vier Apps nutzen das Crate, keine hat mehr ein eigenes `mcp.rs`; Spex mit einer älteren App bietet nur an, was diese kann.
+
+## K11: Crate `bespex-dav`
+Status: offen
+Ziel: CalDAV, CardDAV und Kontakte sind einmal gebaut; Daylet und Maillet nutzen sie (`docs/ZUSAMMENSPIEL.md` §3.2).
+Voraussetzung: keine
+
+- [ ] `daylet-dav` aus Daylet übernehmen, samt Tests gegen Radicale.
+- [ ] Adressbücher lesen (aus `daylet-view/src/dav.rs`): nur Geändertes holen, letzter Stand auf der Platte, `Contact` mit Name, Mailadressen, Telefon, Anschrift, Geburtstag, `UID`.
+- [ ] Anbieterliste `Data/dav-providers/v1` laden (aus `daylet-view/src/providers.rs`).
+
+Prüfung: Daylet läuft mit dem Crate wie vorher; ein kleines Beispiel liest Kontakte ohne Daylet.
 
 ## K6: Crate `bespex-desktop`
 Status: offen
@@ -69,10 +94,8 @@ Voraussetzung: K9 (Fensterform)
 
 - [ ] **Tray:** ksni-Gerüst, Icons in den Größen des Protokolls (`rgba_to_argb`, Verkleinern), die Zustandsmarken nach `docs/GESTALTUNG.md` §8 an genau einer Stelle (Zahl-Pille, Zustandspunkt, Tasse), Prüfung auf einen Tray-Host, Rückfall ohne Host (GNOME ohne Erweiterung). Heute dreifach in Tasqlet `tray.rs`, CodeDeck `tray.rs`/`icon.rs`, Maillet `app/tray.rs`.
 - [ ] **Plattform:** X11 oder Wayland, Desktop, Fenster nach vorn holen unter X11 (Tasqlet/CodeDeck `platform.rs`, CodeDeck `window.rs`).
-- [ ] **Einzelinstanz und Socket:** `$XDG_RUNTIME_DIR/bespex/<app>.sock`, Protokoll aus `docs/interop.md` (Tasqlet `instance.rs`, CodeDeck `hub.rs`).
 - [ ] **Konfiguration:** `~/.config/<app>/`, atomar schreiben, Migration alter Formate.
 - [ ] **Autostart** (Tasqlet, CodeDeck).
-- [ ] **MCP:** den App-neutralen Teil aus Tasqlet übernehmen (stdio-Server mit `rmcp`, Werkzeuge als Tabelle, Weg über den Socket, sonst direkt), sobald Maillet einen MCP-Server bekommt.
 - [ ] **Fensterform** nach K9: Popover am Symbol oder Seitenleiste, Seite des Trays erkennen und merken, Ausblenden bei Fokusverlust, Anheften, Höhe nach Inhalt in Grenzen, breite Details (heute Maillet `app/windows.rs`, Tasqlet `popover.rs`).
 
 Prüfung: Tasqlet, CodeDeck und Maillet nutzen das Crate; ihr Tray-Code schrumpft auf Zustand und Menü; Abnahme auf Cinnamon (X11), KDE (Wayland), GNOME mit und ohne AppIndicator-Erweiterung.

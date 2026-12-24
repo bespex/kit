@@ -43,6 +43,7 @@ gibt es nie doppelt.
 | Quelle | Woher | Am Anfang |
 |---|---|---|
 | Kalender, Aufgaben, Mails | Daylet, Tasqlet, Maillet (eigenes MCP oder Socket) | an |
+| Kontakte (geplant) | Daylet und Maillet; hinaus geht nur die gefragte Person mit dem gefragten Feld | aus |
 | Aktivitäten | ActivityWatch, von Spex übersetzt | aus |
 | Laptop | feste, nur lesende Fragen: Speicher, Programme, Dienste, Fehlerprotokoll | aus |
 | Dokumente | Paperless; die KI erfährt nur die Zahl der Treffer, Stellen liest sie nach Rückfrage | aus |
@@ -50,6 +51,8 @@ gibt es nie doppelt.
 | Internet | die eigene Suche der KI, in einer getrennten Anfrage nur mit der Suchfrage | aus |
 
 - Jede Quelle lässt sich im Fenster abschalten. Braucht eine Frage eine ausgeschaltete, sagt die Antwort das.
+- **Kalender, Kontakte und Mails liest Spex nur über die Apps,** nie mit eigenen Zugangsdaten ([ZUSAMMENSPIEL.md](../ZUSAMMENSPIEL.md)).
+- **Verknüpfungen** (geplant): Ein Eintrag merkt sich die Adresse des anderen, ein Klick springt hin. Keine gemeinsame Datenbank.
 - **Was kein MCP hat, übersetzt Spex** in dieselbe Form. Später bekommen auch fremde Assistenten diese Liste (`spex mcp`), nur lesend
   und jeder einzeln freigegeben.
 - **Feste Fragen, keine Befehlszeile.** Spex führt nichts aus, was die KI sich ausdenkt. Einen Befehl zeigt es zum Kopieren.
@@ -85,7 +88,5 @@ Suche im Internet, wenn im Gespräch schon Privates steht. Geschützte Fenster w
 
 ## 7. Offen
 
-- **Verknüpfungen zwischen Apps** (TODO.md T3): Am Termin „Faschingsfest“ steht die Aufgabe „Kostüm nähen“, ein Klick springt hin.
-  Vorgesehen: Jeder Eintrag hat eine feste Adresse (`daylet://…`), und wer verweist, speichert sie bei sich. Keine gemeinsame Datenbank.
 - **Handy:** Dort kommen Nachrichten und Fotos an, Teilen und Markieren wären der Einstieg (TECHNIK.md §8).
 - **Fotos und Sprechen** als Eingabe.
