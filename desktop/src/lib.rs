@@ -6,9 +6,13 @@
 //! - [`spex_client`]: readiness check, `about` hand-off and on-demand Spex socket start
 //! - [`updates`]: AppImage updater (startup + daily interval + manual check; Tauri glue under `updates`)
 //! - [`hotkey`]: X11 global shortcut (prepared for Wayland portal; Tauri glue under `hotkey`)
+//! - [`logging`]: privacy-safe rotating file logging (`0600`, 2 × 1 MiB) and panic recorder
+//! - [`diagnostics`]: anonymised diagnostic reports with home-directory redaction
 
 pub mod autostart;
+pub mod diagnostics;
 pub mod hotkey;
+pub mod logging;
 pub mod platform;
 pub mod spex_client;
 pub mod updates;
