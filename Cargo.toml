@@ -1,5 +1,5 @@
 [workspace]
-members = ["dav", "spexlet"]
+members = ["dav", "desktop", "spexlet"]
 resolver = "3"
 
 [workspace.package]
